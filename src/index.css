@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: "Roboto Condensed", sans-serif;
+}
+.bg-custom-brown {
+  background-color: #EDE9DD;
+}
+.bg-custom-orange {
+  background-color: #FFC857;
+}
+.bg-custom-purple {
+  background-color: #9D7BF3;
+}
+.bg-custom-pink {
+  background-color: #F66D9B;
+}
+.bg-custom-blue {
+  background-color: #57C7FF;
+}
